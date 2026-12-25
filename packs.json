@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "map-lv",
+      "type": "MAP",
+      "version": 1,
+      "ext": "map",
+      "title": {
+        "en": "Map of Latvia",
+        "ru": "Карта Латвии",
+        "es": "Mapa de Letonia",
+        "fr": "Carte de Lettonie"
+      },
+      "licence": "ODbL-1.0",
+      "sha256": "72c93a1527458ab589accba21f85cdd8a529381a7c549346701ef3efbf756b2d",
+      "sizeBytes": 110239439,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/map-lv-v1.map"
+      ],
+      "attribution": "© OpenStreetMap contributors",
+      "requires": [],
+      "region": "europe/latvia"
+    },
+    {
+      "id": "map-lv-index",
+      "type": "MAP_INDEX",
+      "version": 1,
+      "ext": "sqlite",
+      "title": {
+        "en": "Latvia: place names and supply places",
+        "ru": "Латвия: названия и места снабжения",
+        "es": "Letonia: topónimos y puntos de abastecimiento",
+        "fr": "Lettonie : noms de lieux et points de ravitaillement"
+      },
+      "licence": "ODbL-1.0",
+      "sha256": "b8e9847f3ec4c5ad728c7fcc51084cc2f8cd92f86fa9bbffc233cd7ee959227b",
+      "sizeBytes": 12705792,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/map-lv-index-v1.sqlite"
+      ],
+      "attribution": "© OpenStreetMap contributors",
+      "requires": [
+        "map-lv"
+      ],
+      "region": "europe/latvia"
+    },
+    {
+      "id": "beard-camp-lore-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "The Book of Camp-Lore and Woodcraft",
+        "ru": "Книга лагерной жизни и лесных навыков (на английском)",
+        "es": "El libro de la vida de campamento y el monte (en inglés)",
+        "fr": "Le livre du campement et de la vie dans les bois (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "25a9f381baf46e97f8873d3293776dd6813bbbd3916da8226b4f089d6d055197",
+      "sizeBytes": 2666809,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/beard-camp-lore-en-v1.epub"
+      ],
+      "attribution": "Dan Beard, The Book of Camp-Lore and Woodcraft, 1920",
+      "requires": []
+    },
+    {
+      "id": "beard-shelters-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Shelters, Shacks, and Shanties",
+        "ru": "Укрытия, шалаши и хижины (на английском)",
+        "es": "Refugios, chozas y cabañas (en inglés)",
+        "fr": "Abris, huttes et cabanes (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "f7b6f5d15b41d36f41d74779c6f40c1ba85b22da75f57127075278045f772136",
+      "sizeBytes": 2136868,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/beard-shelters-en-v1.epub"
+      ],
+      "attribution": "D. C. Beard, Shelters, Shacks, and Shanties (1914)",
+      "requires": []
+    },
+    {
+      "id": "fickes-logs-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Building with Logs",
+        "ru": "Строительство из брёвен (на английском)",
+        "es": "Construir con troncos (en inglés)",
+        "fr": "Construire en rondins (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "68f8006e1016f2a59dccfbe37122dc09177e8e467f8c639514c05e11e68d8d3e",
+      "sizeBytes": 1717879,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/fickes-logs-en-v1.epub"
+      ],
+      "attribution": "C. P. Fickes and W. E. Groben, Building with Logs, USDA Miscellaneous Publication 579, 1945",
+      "requires": []
+    },
+    {
+      "id": "fm-21-10-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Field Hygiene and Sanitation (FM 21-10)",
+        "ru": "Полевая гигиена и санитария (FM 21-10) (на английском)",
+        "es": "Higiene y saneamiento en campaña (FM 21-10) (en inglés)",
+        "fr": "Hygiène et assainissement en campagne (FM 21-10) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "679111718e1ba43a2db69abf5074ca874350d3b725811196e4c3a9e8cc926e93",
+      "sizeBytes": 639748,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/fm-21-10-en-v1.epub"
+      ],
+      "attribution": "US Department of the Army and US Marine Corps, FM 21-10 Field Hygiene and Sanitation (2000)",
+      "requires": []
+    },
+    {
+      "id": "fm-3-25-26-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Map Reading and Land Navigation (FM 3-25.26)",
+        "ru": "Чтение карт и ориентирование (FM 3-25.26) (на английском)",
+        "es": "Lectura de mapas y orientación terrestre (FM 3-25.26) (en inglés)",
+        "fr": "Lecture de carte et orientation (FM 3-25.26) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "bc907f756a7e7ad488c355cada64bc3efda29a23e1664ccfb4d4db6e589ba2dc",
+      "sizeBytes": 5594749,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/fm-3-25-26-en-v1.epub"
+      ],
+      "attribution": "US Department of the Army, FM 3-25.26 Map Reading and Land Navigation (2001)",
+      "requires": []
+    },
+    {
+      "id": "fm-4-25-12-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Unit Field Sanitation Team (FM 4-25.12)",
+        "ru": "Полевая санитарная группа (FM 4-25.12) (на английском)",
+        "es": "Equipo de saneamiento de campaña (FM 4-25.12) (en inglés)",
+        "fr": "Équipe d’assainissement en campagne (FM 4-25.12) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "8f8e6b7e0ba431d5638c894692ac87e16cf4d4fde7347f928ee141f3a668517f",
+      "sizeBytes": 223024,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/fm-4-25-12-en-v1.epub"
+      ],
+      "attribution": "US Department of the Army, FM 4-25.12 Unit Field Sanitation Team (2002)",
+      "requires": []
+    },
+    {
+      "id": "fm-5-125-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Rigging Techniques, Procedures, and Applications (FM 5-125)",
+        "ru": "Такелажные работы (FM 5-125) (на английском)",
+        "es": "Técnicas de aparejo (FM 5-125) (en inglés)",
+        "fr": "Techniques de gréage (FM 5-125) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "d3b0f1f6f6f2329a5a9f34dfdf2a55c2cf1c5ab9d3f7268c1eee9e1f6c6149a6",
+      "sizeBytes": 4595115,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/fm-5-125-en-v1.epub"
+      ],
+      "attribution": "US Department of the Army, FM 5-125 Rigging Techniques, Procedures, and Applications (1995, change 1 2001)",
+      "requires": []
+    },
+    {
+      "id": "fm-5-426-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Carpentry (FM 5-426)",
+        "ru": "Плотницкое дело (FM 5-426) (на английском)",
+        "es": "Carpintería (FM 5-426) (en inglés)",
+        "fr": "Charpenterie (FM 5-426) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "6e3cd2fecbaa0ab8f1440eb0bb1815729a2e7cf618f8484df5b47900fa89bab9",
+      "sizeBytes": 5149060,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/fm-5-426-en-v1.epub"
+      ],
+      "attribution": "US Department of the Army, FM 5-426 Carpentry (1995)",
+      "requires": []
+    },
+    {
+      "id": "griffith-carpentry-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Carpentry",
+        "ru": "Плотницкое дело (Гриффит) (на английском)",
+        "es": "Carpintería (Griffith) (en inglés)",
+        "fr": "Charpenterie (Griffith) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "b2b6d1c9245ca216dca8361e32100f6eae751b3ba3bee24348474963d2fa30f3",
+      "sizeBytes": 2342613,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/griffith-carpentry-en-v1.epub"
+      ],
+      "attribution": "Ira Samuel Griffith, Carpentry, fourth edition, 1919",
+      "requires": []
+    },
+    {
+      "id": "ilgen-forge-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Forge Work",
+        "ru": "Кузнечное дело (на английском)",
+        "es": "Trabajo de forja (en inglés)",
+        "fr": "Travail à la forge (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "712324b9a8fe98f516a891f96d580765ad57534dd1b997201f6f78b5ba6aa933",
+      "sizeBytes": 1888735,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/ilgen-forge-en-v1.epub"
+      ],
+      "attribution": "William L. Ilgen, Forge Work, American Book Company, 1912",
+      "requires": []
+    },
+    {
+      "id": "navedtra-14256-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Tools and Their Uses (NAVEDTRA 14256)",
+        "ru": "Инструменты и их применение (NAVEDTRA 14256) (на английском)",
+        "es": "Las herramientas y su uso (NAVEDTRA 14256) (en inglés)",
+        "fr": "Les outils et leur usage (NAVEDTRA 14256) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "dae1df64d143eff843065cb3b8e08362f7759d562d420e648b716d06c922b1e5",
+      "sizeBytes": 9901348,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/navedtra-14256-en-v1.epub"
+      ],
+      "attribution": "US Navy NAVEDTRA 14256 Tools and Their Uses (1992), with TM 9-243 (1983)",
+      "requires": []
+    },
+    {
+      "id": "phillips-bees-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Bees (USDA Farmers' Bulletin 447)",
+        "ru": "Пчёлы (бюллетень фермера 447) (на английском)",
+        "es": "Las abejas (boletín agrícola 447) (en inglés)",
+        "fr": "Les abeilles (bulletin agricole 447) (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "5cfcc2d7fa7e5c98110bca4d4f01b84ccb17c375a0bd4d5a30c5595d57de3a82",
+      "sizeBytes": 369444,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/phillips-bees-en-v1.epub"
+      ],
+      "attribution": "E. F. Phillips, Bees, USDA Farmers' Bulletin 447 (1911)",
+      "requires": []
+    },
+    {
+      "id": "rexford-garden-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "A-B-C of Vegetable Gardening",
+        "ru": "Азбука огородничества (на английском)",
+        "es": "El abecé del huerto (en inglés)",
+        "fr": "L’abc du potager (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "b86a1778e4b97ca8ade2b0bf4e1a4fe8422ed9c48ce676b68a8c884ea4b8de2c",
+      "sizeBytes": 62962,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/rexford-garden-en-v1.epub"
+      ],
+      "attribution": "Eben E. Rexford, A-B-C of Vegetable Gardening, Harper, 1916",
+      "requires": []
+    },
+    {
+      "id": "ruwiki-survival-ru",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Survival: Wikipedia articles (in Russian)",
+        "ru": "Выживание: статьи Википедии",
+        "es": "Supervivencia: artículos de Wikipedia (en ruso)",
+        "fr": "Survie : articles de Wikipédia (en russe)"
+      },
+      "licence": "CC-BY-SA-4.0",
+      "sha256": "a57419548a3362256db54ab7224b13301376607f5d369100f585e6bac4fa6b44",
+      "sizeBytes": 96572,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/ruwiki-survival-ru-v1.epub"
+      ],
+      "attribution": "Участники Википедии, статьи ru.wikipedia.org (названия глав = названия статей), CC BY-SA 4.0",
+      "requires": []
+    },
+    {
+      "id": "verrill-knots-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Knots, Splices and Rope Work",
+        "ru": "Узлы, сплесни и работа с верёвкой (на английском)",
+        "es": "Nudos, empalmes y cabuyería (en inglés)",
+        "fr": "Nœuds, épissures et travail des cordages (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "6af3f7268fc408210a5fbe3237895c8a302eb3b7826302fa1db733a177421553",
+      "sizeBytes": 1811105,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/verrill-knots-en-v1.epub"
+      ],
+      "attribution": "A. Hyatt Verrill, Knots, Splices and Rope Work",
+      "requires": []
+    },
+    {
+      "id": "wallace-packing-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Packing and Portaging",
+        "ru": "Укладка груза и переноска (на английском)",
+        "es": "Equipaje y porteo (en inglés)",
+        "fr": "Paquetage et portage (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "f075a0b64583205de6fe3e5e2f9bbb33e45fef2b39b13731ecdf20fd5f8b8a24",
+      "sizeBytes": 240161,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/wallace-packing-en-v1.epub"
+      ],
+      "attribution": "Dillon Wallace, Packing and Portaging, Outing, 1912",
+      "requires": []
+    },
+    {
+      "id": "wheeler-wood-en",
+      "type": "BOOK",
+      "version": 1,
+      "ext": "epub",
+      "title": {
+        "en": "Wood-working for Beginners",
+        "ru": "Работа по дереву для начинающих (на английском)",
+        "es": "Carpintería para principiantes (en inglés)",
+        "fr": "Le travail du bois pour débutants (en anglais)"
+      },
+      "licence": "public-domain",
+      "sha256": "a94961e22dbcdfc50385c78a524c9062f63a61e3b3054d67d30d5726dfe917ce",
+      "sizeBytes": 4673012,
+      "urls": [
+        "https://github.com/Grinstudio/p-doom-packs/releases/download/packs/wheeler-wood-en-v1.epub"
+      ],
+      "attribution": "Charles G. Wheeler, Wood-working for Beginners, Putnam, 1900",
+      "requires": []
+    }
+  ],
+  "regions": {
+    "europe": {
+      "en": "Europe",
+      "ru": "Европа",
+      "es": "Europa",
+      "fr": "Europe"
+    },
+    "europe/latvia": {
+      "en": "Latvia",
+      "ru": "Латвия",
+      "es": "Letonia",
+      "fr": "Lettonie"
+    }
+  }
+}
